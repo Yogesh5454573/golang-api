@@ -1,11 +1,6 @@
 package controllers
 
-import (
-	"net/http"
-	"github.com/gin-gonic/gin"
-	"golang-api/database"
-	"golang-api/models"
-)
+import ("net/http";"github.com/gin-gonic/gin";"golang-api/database";"golang-api/models")
 
 func CreateUser(c *gin.Context) {
 	var users models.Users
