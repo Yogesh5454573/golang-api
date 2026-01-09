@@ -1,10 +1,6 @@
 package database
 
-import (
-	"gorm.io/driver/mysql"
-	"gorm.io/gorm"
-	"log"
-)
+import ("gorm.io/driver/mysql";"gorm.io/gorm";"log")
 
 var DB *gorm.DB
 
